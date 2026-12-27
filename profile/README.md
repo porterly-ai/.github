@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://porterly.ai/">
-    <img src="../assets/banner.png" alt="Porterly — Global software, local compliance" width="100%">
+    <img src="https://raw.githubusercontent.com/porterly-ai/.github/main/assets/banner.png" alt="Porterly — Global software, local compliance" width="100%">
   </a>
 </p>
 
