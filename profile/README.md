@@ -21,7 +21,7 @@
 
 ### Open-source & developer tools
 
-- **[`regbench`](https://github.com/porterly-ai/regbench)** — Open-source 0–100 Foreign SaaS Launch & Privacy Friction Benchmark covering **146 jurisdictions (172 countries incl. EU-27)**, **10 privacy representative providers**, 4 MoR/tax engines, and a daily automated regulator-portal reachability monitor (`regbench.dev`, MIT).
+- **[`regbench`](https://github.com/porterly-ai/regbench)** — Open-source 0–100 Foreign SaaS Launch & Privacy Friction Benchmark covering **146 jurisdictions (172 countries incl. EU-27)**, **20 privacy representative providers**, 6 MoR/tax engines, and a daily automated regulator-portal reachability monitor (`regbench.dev`, MIT).
 - **[`non-eu-privacy-atlas`](https://github.com/porterly-ai/non-eu-privacy-atlas)** — MIT-licensed, machine-readable 2026 dataset, per-country Markdown briefs, and a zero-dependency **read-only MCP server** covering 12 non-EU jurisdictions (Egypt, Saudi Arabia, Thailand, UAE, Vietnam, Indonesia, South Korea, Türkiye, China, Rwanda, Kenya, and Ghana).
 
 ### Operational guides on `porterly.ai`
